@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>QuasarBot - Partnership bot for Discord</title>
-<meta name="description" content="QuasarBot checks partnership ads and manages the Rep Role. It has optional join-and-leave protection and a trap channel.">
+<meta name="description" content="QuasarBot checks partnership ads and manages the Rep Role. It has optional join-and-leave protection, a trap channel and Anti-Nuke.">
 <meta name="theme-color" content="#1e1f22">
 <meta property="og:title" content="QuasarBot - Partnership bot for Discord">
 <meta property="og:description" content="Checks partnership ads and manages your Rep Role.">
@@ -185,7 +185,7 @@ footer{padding:60px 0 36px;border-top:1px solid var(--line);margin-top:96px}
 <section class="hero" id="top">
   <div class="wrap">
     <h1>A partnership bot for Discord</h1>
-    <p class="lead">QuasarBot checks partnership ads and manages your Rep Role. It also has optional join-and-leave protection and a trap channel.</p>
+    <p class="lead">QuasarBot checks partnership ads and manages your Rep Role. It also has optional join-and-leave protection, a trap channel and Anti-Nuke.</p>
     <div class="hero__cta">
       <a class="btn" data-invite href="https://discord.com/oauth2/authorize?client_id=1455404194348662848&permissions=275146730631&scope=bot%20applications.commands">Add to Discord</a>
       <a class="btn btn--dark" href="https://discord.gg/kXwAQRNq2d">Support server</a>
@@ -212,6 +212,7 @@ footer{padding:60px 0 36px;border-top:1px solid var(--line);margin-top:96px}
       <article class="card"><h3>Automatic Rep Role</h3><p>Mentioned partners get your Rep Role. If the ad is deleted, the role is removed unless another tracked ad still counts.</p></article>
       <article class="card"><h3>Join-and-leave protection</h3><p>Optionally ban members who join and leave within 24 hours. View Audit Log helps the bot tell when a moderator removed them.</p></article>
       <article class="card"><h3>Trap channel</h3><p>Pick a channel nobody should post in and choose Ban or Kick. Anyone who posts there gets that action. Staff are exempt.</p></article>
+      <article class="card"><h3>Anti-Nuke <span class="tag">NEW</span></h3><p>Stops mass channel or role deletes, mass bans or kicks, webhook spam, bot adds and sudden admin permissions. The nuker is banned, kicked or stripped of dangerous roles, and Auto-Recovery can put back what they deleted. The owner and trusted users are never touched.</p></article>
       <article class="card"><h3>Daily scan</h3><p>Once a day, after midnight in your server's timezone, the bot checks the last 100 messages in the ad channel to catch what it missed.</p></article>
       <article class="card"><h3>Logs</h3><p>Partnerships, removed ads and moderation actions are reported in the log channel you choose.</p></article>
     </div>
@@ -260,7 +261,8 @@ footer{padding:60px 0 36px;border-top:1px solid var(--line);margin-top:96px}
       <div class="perm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><div><b>Manage Roles</b><span>Give and remove the Rep Role.</span></div></div>
       <div class="perm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><div><b>Manage Messages</b><span>Delete rejected ads and trap channel messages.</span></div></div>
       <div class="perm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><div><b>Ban and Kick Members</b><span>Join protection, the trap channel and rep leave action.</span></div></div>
-      <div class="perm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><div><b>View Audit Log</b><span>Tell a moderator's kick from someone leaving.</span></div></div>
+      <div class="perm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><div><b>View Audit Log</b><span>Tell a moderator's kick from someone leaving, and see who is behind a mass action for Anti-Nuke.</span></div></div>
+      <div class="perm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><div><b>Manage Channels and Webhooks (optional)</b><span>Only for Anti-Nuke Auto-Recovery: restore deleted channels and remove webhooks a nuker made. Give them in your server's role settings.</span></div></div>
       <div class="perm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><div><b>Read, Send, Embed, Attach</b><span>View channels and history, send messages (threads included), embed links, attach files and use external emojis.</span></div></div>
       <div class="perm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><div><b>Create Invite</b><span>Lets the developer create a single-use, 24-hour invite to your server for support.</span></div></div>
     </div>
@@ -274,8 +276,9 @@ footer{padding:60px 0 36px;border-top:1px solid var(--line);margin-top:96px}
       <details><summary>The Rep Role is not being given out</summary><p>Usually QuasarBot's own role sits below the Rep Role. Open Server Settings, then Roles, and drag QuasarBot above it. Run <code>/config</code> and it lists anything else that is wrong.</p></details>
       <details><summary>Who can use the setup commands?</summary><p>The server owner and anyone with the Manage Server permission. Members with Manage Messages, Manage Server or Administrator are exempt from the trap channel.</p></details>
       <details><summary>Do I have to use the bans?</summary><p>No. Join-and-leave protection is a switch in <code>/setup</code>, the trap channel only works if you pick one, and the rep leave action can just delete ads without banning.</p></details>
+      <details><summary>How does Anti-Nuke work?</summary><p>Turn it on in <code>/setup</code>, page 3. If one person does too much damage too fast (3 actions in 30 seconds on Normal), they get the punishment you chose. The server owner, the bot and your trusted users are exempt, so add moderators who clear out spam in bulk. Put QuasarBot's role near the top of your role list so it can act on people below it. Kicks, and members who lost a deleted role, cannot be restored.</p></details>
       <details><summary>What happens if I remove the bot?</summary><p>QuasarBot deletes your server's settings and tracking records from its database. Copies in earlier backups are not removed automatically.</p></details>
-      <details><summary>What data does it store?</summary><p>Your server's settings, IDs for tracked ads, and short-term join records when join-and-leave protection is on. Read the full details in the <a href="privacy.html">Privacy Policy</a>.</p></details>
+      <details><summary>What data does it store?</summary><p>Your server's settings (including Anti-Nuke options and trusted user IDs), IDs for tracked ads, and short-term join records when join-and-leave protection is on. Read the full details in the <a href="privacy.html">Privacy Policy</a>.</p></details>
       <details><summary>Something is broken. Where do I get help?</summary><p>Run <code>/report</code> to open a private ticket, or ask in the <a href="https://discord.gg/kXwAQRNq2d">support server</a>.</p></details>
     </div>
   </div>
@@ -331,6 +334,12 @@ footer{padding:60px 0 36px;border-top:1px solid var(--line);margin-top:96px}
       {at:900,  sys:"mango has the Rep Role"},
       {at:2400, gone:"b"},
       {at:3000, add:{who:"QuasarBot", bot:1, where:"in #mod-log", embed:{bad:1, t:"Ad Removed", rows:[["Channel","#partnerships"],["Role removed from","@mango"]]}}}
+    ]},
+    {label:"Anti-Nuke", chan:"general", steps:[
+      {at:300,  sys:"rogue_admin deleted #announcements"},
+      {at:1100, sys:"rogue_admin deleted #rules"},
+      {at:1900, sys:"rogue_admin deleted #events"},
+      {at:2800, add:{who:"QuasarBot", bot:1, where:"in #mod-log", embed:{bad:1, t:"Anti-Nuke Triggered", rows:[["User","@rogue_admin"],["Punishment","Banned"],["Recovery","3 channels restored"]]}}}
     ]},
     {label:"Trap channel", chan:"do-not-type", steps:[
       {at:300,  add:{who:"QuasarBot", bot:1, text:"**Do not post in this channel.** Anyone who does is banned automatically."}},
