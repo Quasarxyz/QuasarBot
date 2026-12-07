@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>QuasarBot - Partnership bot for Discord</title>
-<meta name="description" content="QuasarBot checks partnership ads and manages the Rep Role. It has optional join-and-leave protection, a trap channel and Anti-Nuke.">
+<meta name="description" content="QuasarBot checks partnership ads and manages the Rep Role. It also has AFK, moderation commands, join-and-leave protection, a trap channel and Anti-Nuke.">
 <meta name="theme-color" content="#1e1f22">
 <link rel="icon" type="image/jpeg" href="data:image/jpeg;base64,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">
 <meta property="og:title" content="QuasarBot - Partnership bot for Discord">
-<meta property="og:description" content="Checks partnership ads and manages your Rep Role.">
+<meta property="og:description" content="Partnership ads, AFK, moderation and Anti-Nuke in one Discord bot.">
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -181,7 +181,7 @@ footer{padding:60px 0 36px;border-top:1px solid var(--line);margin-top:96px}
       <a href="#faq">FAQ</a>
       <a href="https://discord.gg/kXwAQRNq2d">Support</a>
     </nav>
-    <a class="btn btn--sm" data-invite href="https://discord.com/oauth2/authorize?client_id=1455404194348662848&permissions=275683601559&scope=bot%20applications.commands">Add to Discord</a>
+    <a class="btn btn--sm" data-invite href="https://discord.com/oauth2/authorize?client_id=1455404194348662848&permissions=1375195229335&scope=bot%20applications.commands">Add to Discord</a>
   </div>
 </header>
 
@@ -189,9 +189,9 @@ footer{padding:60px 0 36px;border-top:1px solid var(--line);margin-top:96px}
 <section class="hero" id="top">
   <div class="wrap">
     <h1>A partnership bot for Discord</h1>
-    <p class="lead">QuasarBot checks partnership ads and manages your Rep Role. It also has optional join-and-leave protection, a trap channel and Anti-Nuke.</p>
+    <p class="lead">QuasarBot checks partnership ads and manages your Rep Role. It also has AFK, moderation commands, optional join-and-leave protection, a trap channel and Anti-Nuke.</p>
     <div class="hero__cta">
-      <a class="btn" data-invite href="https://discord.com/oauth2/authorize?client_id=1455404194348662848&permissions=275683601559&scope=bot%20applications.commands">Add to Discord</a>
+      <a class="btn" data-invite href="https://discord.com/oauth2/authorize?client_id=1455404194348662848&permissions=1375195229335&scope=bot%20applications.commands">Add to Discord</a>
       <a class="btn btn--dark" href="https://discord.gg/kXwAQRNq2d">Support server</a>
     </div>
 
@@ -217,6 +217,9 @@ footer{padding:60px 0 36px;border-top:1px solid var(--line);margin-top:96px}
       <article class="card"><h3>Join-and-leave protection</h3><p>Optionally ban members who join and leave within 24 hours. View Audit Log helps the bot tell when a moderator removed them.</p></article>
       <article class="card"><h3>Trap channel</h3><p>Pick a channel nobody should post in and choose Ban or Kick. Anyone who posts there gets that action. Staff are exempt.</p></article>
       <article class="card"><h3>Anti-Nuke <span class="tag">NEW</span></h3><p>Stops mass channel or role deletes, mass bans or kicks, webhook spam, bot adds and sudden admin permissions. The nuker is banned, kicked or stripped of dangerous roles, and Auto-Recovery can put back what they deleted. The owner and trusted users are never touched.</p></article>
+      <article class="card"><h3>AFK status <span class="tag">NEW</span></h3><p>Go AFK with a reason. When someone mentions you, the bot tells them you are away, and when you talk again it welcomes you back with links to the messages you missed. Admins can switch it off or ignore channels.</p></article>
+      <article class="card"><h3>Moderation commands <span class="tag">NEW</span></h3><p>Kick, ban, unban, timeout, warn, purge, slowmode, lock, unlock, and add or remove a role. Each action is saved in the audit log and posted in your log channel.</p></article>
+      <article class="card"><h3>Slash or prefix</h3><p>Every command works as a slash command or with a prefix. The default is <code>q</code> (like <code>qhelp</code>) and admins can change it with <code>/prefix</code>.</p></article>
       <article class="card"><h3>Daily scan</h3><p>Once a day, after midnight in your server's timezone, the bot checks the last 100 messages in the ad channel to catch what it missed.</p></article>
       <article class="card"><h3>Logs</h3><p>Partnerships, removed ads and moderation actions are reported in the log channel you choose.</p></article>
     </div>
@@ -241,16 +244,29 @@ footer{padding:60px 0 36px;border-top:1px solid var(--line);margin-top:96px}
   <div class="wrap">
     <div class="sec__head">
       <h2 id="c-h">Commands</h2>
-      <p>Select a command to copy it. Admin commands need the Manage Server permission.</p>
+      <p>Select a command to copy it. Every command also works with the prefix, like <code>qhelp</code>. Admin commands need the Manage Server permission.</p>
     </div>
     <div class="cmds" id="cmds">
       <div class="cmd"><button type="button">/setup</button><div><b>Setup wizard</b><small>Admin</small><p>Channels, roles and protections. Nothing saves until you press Save Changes.</p></div></div>
       <div class="cmd"><button type="button">/config</button><div><b>View settings</b><small>Admin</small><p>Shows your settings and anything that needs fixing.</p></div></div>
       <div class="cmd"><button type="button">/timezone</button><div><b>Set timezone</b><small>Admin</small><p>Sets the time for the daily check, like <code>Asia/Manila</code>.</p></div></div>
+      <div class="cmd"><button type="button">/prefix</button><div><b>Change the prefix</b><small>Admin</small><p>Shows or changes the prefix for this server. The default is <code>q</code>.</p></div></div>
+      <div class="cmd"><button type="button">/afkconfig</button><div><b>AFK settings</b><small>Admin</small><p>Turn AFK on or off, ignore channels, or clear someone's AFK.</p></div></div>
       <div class="cmd"><button type="button">/help</button><div><b>Help menu</b><p>A guide for each feature.</p></div></div>
       <div class="cmd"><button type="button">/invite</button><div><b>Invite the bot</b><p>Link to add QuasarBot to another server.</p></div></div>
       <div class="cmd"><button type="button">/report</button><div><b>Get support</b><p>Opens a private support ticket.</p></div></div>
       <div class="cmd"><button type="button">/about</button><div><b>About</b><p>Developer, uptime, server count and legal links.</p></div></div>
+      <div class="cmd"><button type="button">/afk</button><div><b>Go AFK</b><p>Set an AFK message. The bot tells people who mention you and welcomes you back.</p></div></div>
+      <div class="cmd"><button type="button">/afklist</button><div><b>Who is AFK</b><p>Lists the members who are AFK in this server.</p></div></div>
+      <div class="cmd"><button type="button">/kick</button><div><b>Kick a member</b><small>Mod</small><p>Removes a member. They can join again.</p></div></div>
+      <div class="cmd"><button type="button">/ban</button><div><b>Ban a user</b><small>Mod</small><p>Bans a member, or a user by ID.</p></div></div>
+      <div class="cmd"><button type="button">/unban</button><div><b>Unban a user</b><small>Mod</small><p>Lifts a ban using the user ID.</p></div></div>
+      <div class="cmd"><button type="button">/timeout</button><div><b>Time out a member</b><small>Mod</small><p>Mutes a member for a time like <code>10m</code>, <code>2h</code> or <code>1d</code>.</p></div></div>
+      <div class="cmd"><button type="button">/warn</button><div><b>Warn a member</b><small>Mod</small><p>Saves a warning. Use <code>/warnings</code> to list them and <code>/delwarn</code> to remove one.</p></div></div>
+      <div class="cmd"><button type="button">/purge</button><div><b>Delete messages</b><small>Mod</small><p>Deletes 1 to 100 recent messages, or only one member's.</p></div></div>
+      <div class="cmd"><button type="button">/slowmode</button><div><b>Set slowmode</b><small>Mod</small><p>Sets the slowmode for the channel, in seconds.</p></div></div>
+      <div class="cmd"><button type="button">/lock</button><div><b>Lock a channel</b><small>Mod</small><p>Stops everyone from sending messages. <code>/unlock</code> opens it again.</p></div></div>
+      <div class="cmd"><button type="button">/role add</button><div><b>Add or remove a role</b><small>Mod</small><p>Use <code>/role add</code> or <code>/role remove</code> on a member.</p></div></div>
     </div>
   </div>
 </section>
@@ -259,14 +275,15 @@ footer{padding:60px 0 36px;border-top:1px solid var(--line);margin-top:96px}
   <div class="wrap">
     <div class="sec__head">
       <h2 id="p-h">Permissions</h2>
-      <p>The invite link does not request Administrator.</p>
+      <p>The invite link does not request Administrator. People who run moderation commands still need the same permission themselves.</p>
     </div>
     <div class="perms">
-      <div class="perm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><div><b>Manage Roles</b><span>Give and remove the Rep Role.</span></div></div>
-      <div class="perm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><div><b>Manage Messages</b><span>Delete rejected ads and trap channel messages.</span></div></div>
-      <div class="perm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><div><b>Ban and Kick Members</b><span>Join protection, the trap channel and rep leave action.</span></div></div>
+      <div class="perm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><div><b>Manage Roles</b><span>Give and remove the Rep Role, and for the role add and role remove commands.</span></div></div>
+      <div class="perm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><div><b>Manage Messages</b><span>Delete rejected ads and trap channel messages, and for the purge command.</span></div></div>
+      <div class="perm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><div><b>Ban and Kick Members</b><span>Join protection, the trap channel, the rep leave action, and the kick, ban and unban commands.</span></div></div>
+      <div class="perm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><div><b>Moderate Members</b><span>Used by the timeout command to mute a member for a set time.</span></div></div>
       <div class="perm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><div><b>View Audit Log</b><span>Tell a moderator's kick from someone leaving, and see who is behind a mass action for Anti-Nuke.</span></div></div>
-      <div class="perm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><div><b>Manage Channels and Webhooks</b><span>Used by Anti-Nuke Auto-Recovery to restore deleted channels and remove webhooks a nuker made. Requested by the invite link.</span></div></div>
+      <div class="perm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><div><b>Manage Channels and Webhooks</b><span>Anti-Nuke Auto-Recovery restores deleted channels and removes webhooks a nuker made. Manage Channels also lets slowmode, lock and unlock work.</span></div></div>
       <div class="perm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><div><b>Read, Send, Embed, Attach</b><span>View channels and history, send messages (threads included), embed links, attach files and use external emojis.</span></div></div>
       <div class="perm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><div><b>Create Invite</b><span>Lets the developer create a single-use, 24-hour invite to your server for support.</span></div></div>
     </div>
@@ -281,8 +298,11 @@ footer{padding:60px 0 36px;border-top:1px solid var(--line);margin-top:96px}
       <details><summary>Who can use the setup commands?</summary><p>The server owner and anyone with the Manage Server permission. Members with Manage Messages, Manage Server or Administrator are exempt from the trap channel.</p></details>
       <details><summary>Do I have to use the bans?</summary><p>No. Join-and-leave protection is a switch in <code>/setup</code>, the trap channel only works if you pick one, and the rep leave action can just delete ads without banning.</p></details>
       <details><summary>How does Anti-Nuke work?</summary><p>Turn it on in <code>/setup</code>, page 3. If one person does too much damage too fast (3 actions in 30 seconds on Normal), they get the punishment you chose. The server owner, the bot and your trusted users are exempt, so add moderators who clear out spam in bulk. Put QuasarBot's role near the top of your role list so it can act on people below it. Kicks, and members who lost a deleted role, cannot be restored.</p></details>
-      <details><summary>What happens if I remove the bot?</summary><p>QuasarBot deletes your server's settings and tracking records from its database. Copies in earlier backups are not removed automatically.</p></details>
-      <details><summary>What data does it store?</summary><p>Your server's settings (including Anti-Nuke options and trusted user IDs), IDs for tracked ads, and short-term join records when join-and-leave protection is on. Read the full details in the <a href="privacy.html">Privacy Policy</a>.</p></details>
+      <details><summary>How does AFK work?</summary><p>Run <code>/afk</code> (or <code>qafk</code>) with a reason. When someone mentions you, the bot tells them you are away. When you talk again it welcomes you back and links the messages that pinged you. Admins can turn AFK off or ignore channels with <code>/afkconfig</code>.</p></details>
+      <details><summary>Can I use a prefix instead of slash commands?</summary><p>Yes. Every command also works with the prefix, <code>q</code> by default, like <code>qhelp</code> or <code>qkick @user spam</code>. Admins can change it with <code>/prefix</code>.</p></details>
+      <details><summary>What do the moderation commands need?</summary><p>You need the matching Discord permission and a role above the member. QuasarBot needs the same permission, with its role above the member too. Every action is saved in the audit log and posted in your log channel.</p></details>
+      <details><summary>What happens if I remove the bot?</summary><p>QuasarBot deletes your server's settings, AFK records, warnings and tracking records from its database. Copies in earlier backups are not removed automatically.</p></details>
+      <details><summary>What data does it store?</summary><p>Your server's settings (including Anti-Nuke options and trusted user IDs), IDs for tracked ads, AFK messages, moderator warnings, and short-term join records when join-and-leave protection is on. Read the full details in the <a href="privacy.html">Privacy Policy</a>.</p></details>
       <details><summary>Something is broken. Where do I get help?</summary><p>Run <code>/report</code> to open a private ticket, or ask in the <a href="https://discord.gg/kXwAQRNq2d">support server</a>.</p></details>
     </div>
   </div>
@@ -292,7 +312,7 @@ footer{padding:60px 0 36px;border-top:1px solid var(--line);margin-top:96px}
   <div class="cta">
     <h2>Add QuasarBot</h2>
     <p>After adding it, run <code>/setup</code>.</p>
-    <a class="btn" data-invite href="https://discord.com/oauth2/authorize?client_id=1455404194348662848&permissions=275683601559&scope=bot%20applications.commands">Add to Discord</a>
+    <a class="btn" data-invite href="https://discord.com/oauth2/authorize?client_id=1455404194348662848&permissions=1375195229335&scope=bot%20applications.commands">Add to Discord</a>
   </div>
 </section>
 </main>
@@ -350,6 +370,19 @@ footer{padding:60px 0 36px;border-top:1px solid var(--line);margin-top:96px}
       {at:1500, add:{id:"c", who:"free_gift_4u", text:"FREE GIFT CARDS click here now"}},
       {at:2500, gone:"c"},
       {at:3000, add:{who:"QuasarBot", bot:1, where:"in #mod-log", embed:{bad:1, t:"Trap Triggered", rows:[["User","@free_gift_4u"],["Action","Ban"]]}}}
+    ]},
+    {label:"AFK", chan:"general", steps:[
+      {at:300,  sys:"mango used /afk: eating dinner"},
+      {at:1300, add:{who:"kiwi", text:"@mango are you free to talk partnerships?"}},
+      {at:2200, add:{who:"QuasarBot", bot:1, text:"**mango** is AFK: eating dinner"}},
+      {at:3700, add:{who:"mango", text:"back!"}},
+      {at:4400, add:{who:"QuasarBot", bot:1, text:"Welcome back @mango! I removed your AFK. You were pinged 1 time."}}
+    ]},
+    {label:"Moderation", chan:"general", steps:[
+      {at:300,  add:{id:"m", who:"spam_bot_77", text:"buy followers cheap!!! dm me"}},
+      {at:1500, sys:"kiwi used /timeout spam_bot_77 for 1h"},
+      {at:2300, gone:"m"},
+      {at:2900, add:{who:"QuasarBot", bot:1, where:"in #mod-log", embed:{bad:1, t:"Member timed out", rows:[["Member","@spam_bot_77"],["Moderator","@kiwi"],["Until","in 1 hour"],["Reason","spam"]]}}}
     ]}
   ];
 
