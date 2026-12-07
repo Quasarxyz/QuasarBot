@@ -88,7 +88,7 @@ footer{margin-top:60px}
       <a href="index.html#faq">FAQ</a>
       <a href="https://discord.gg/kXwAQRNq2d">Support</a>
     </nav>
-    <a class="btn btn--sm" href="https://discord.com/oauth2/authorize?client_id=1455404194348662848&amp;permissions=275683601559&amp;scope=bot%20applications.commands">Add to Discord</a>
+    <a class="btn btn--sm" href="https://discord.com/oauth2/authorize?client_id=1455404194348662848&amp;permissions=1375195229335&amp;scope=bot%20applications.commands">Add to Discord</a>
   </div>
 </header>
 <main id="main" class="doc">
@@ -106,6 +106,12 @@ footer{margin-top:60px}
 <ul><li>Server ID, user ID of the partner who was mentioned in an ad, and the ID of the ad message and its channel</li></ul>
 <p><strong>Join records (only when join-and-leave protection is on):</strong></p>
 <ul><li>Server ID, user ID and join time of new members, used to catch members who left while the bot was offline</li></ul>
+<p><strong>AFK status (only when a member uses the AFK command):</strong></p>
+<ul><li>Server ID, user ID, the reason the member typed, the time they went AFK, and a short list of links to messages that mentioned them while away. Removed when the member comes back, when they leave the server, or when the bot is removed.</li></ul>
+<p><strong>Moderator warnings (only when a moderator uses the warn command):</strong></p>
+<ul><li>Server ID, the warned member's user ID, the moderator's user ID, the reason and the time. Moderators can delete them with the delwarn and clearwarns commands, and they are deleted when the bot is removed from the server.</li></ul>
+<p><strong>Server prefix:</strong></p>
+<ul><li>The command prefix a server chose, stored with the server's other settings</li></ul>
 <p><strong>Bot status data:</strong></p>
 <ul><li>When the last daily scan ran for a server</li></ul>
 <h2>3. Data the bot reads but does not store</h2>
