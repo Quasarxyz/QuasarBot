@@ -93,7 +93,7 @@ footer{margin-top:60px}
 </header>
 <main id="main" class="doc">
 <h1>QuasarBot Privacy Policy</h1>
-<p class="upd">Last updated: December 4, 2026</p>
+<p class="upd">Last updated: December 10, 2026</p>
 <p>This policy explains what data QuasarBot ("the bot") collects, why, how long it is kept, and what choices you have. By adding or using the bot, you agree to this policy. If you do not agree, please do not use the bot.</p>
 <p>Questions? Join the support server: <a href="https://discord.gg/kXwAQRNq2d">https://discord.gg/kXwAQRNq2d</a></p>
 <h2>1. What QuasarBot is</h2>
@@ -107,7 +107,7 @@ footer{margin-top:60px}
 <p><strong>Join records (only when join-and-leave protection is on):</strong></p>
 <ul><li>Server ID, user ID and join time of new members, used to catch members who left while the bot was offline</li></ul>
 <p><strong>AFK status (only when a member uses the AFK command):</strong></p>
-<ul><li>Server ID, user ID, the reason the member typed, the time they went AFK, and a short list of links to messages that mentioned them while away. Removed when the member comes back, when they leave the server, or when the bot is removed.</li></ul>
+<ul><li>Server ID (or, if the member chose all servers, a marker for all servers instead), user ID, the reason the member typed, the time they went AFK, and a short list of links to messages that mentioned them while away. Removed when the member comes back. A server-only AFK is also removed when they leave that server or when the bot is removed from it. An all-servers AFK is not tied to one server and is removed when the member next talks in any server with the bot.</li></ul>
 <p><strong>Moderator warnings (only when a moderator uses the warn command):</strong></p>
 <ul><li>Server ID, the warned member's user ID, the moderator's user ID, the reason and the time. Moderators can delete them with the delwarn and clearwarns commands, and they are deleted when the bot is removed from the server.</li></ul>
 <p><strong>AutoMod (only when an admin turns it on):</strong></p>
