@@ -110,6 +110,8 @@ footer{margin-top:60px}
 <ul><li>Server ID, user ID, the reason the member typed, the time they went AFK, and a short list of links to messages that mentioned them while away. Removed when the member comes back, when they leave the server, or when the bot is removed.</li></ul>
 <p><strong>Moderator warnings (only when a moderator uses the warn command):</strong></p>
 <ul><li>Server ID, the warned member's user ID, the moderator's user ID, the reason and the time. Moderators can delete them with the delwarn and clearwarns commands, and they are deleted when the bot is removed from the server.</li></ul>
+<p><strong>AutoMod (only when an admin turns it on):</strong></p>
+<ul><li>The server ID and the rules the admin chose: limits, blocked words, allowed websites, and exempt channel and role IDs. Strikes are kept in memory for a few minutes and are not saved. When AutoMod times out, kicks or bans someone it saves a warning with the member ID, the reason and the time, the same as a moderator's warning. Message text is not saved in the database; a copy of a removed message is posted in the server's own log channel for its moderators.</li></ul>
 <p><strong>Server prefix:</strong></p>
 <ul><li>The command prefix a server chose, stored with the server's other settings</li></ul>
 <p><strong>Bot status data:</strong></p>
